@@ -85,7 +85,7 @@ body{
 
 
 
-/* .container{
+ .container{
     position: absolute;
     top: 50%;
     left: 50%;
@@ -132,7 +132,7 @@ body{
 }
 
 /* here n = 0, 1, 2, 3,... */
-/* .slide .item:nth-child(n + 6){
+.slide .item:nth-child(n + 6){
     left: calc(50% + 660px);
     opacity: 0;
 }
@@ -218,4 +218,4 @@ body{
 .button button:hover{
     background: #ababab;
     color: #fff;
-} */ 
+} 
